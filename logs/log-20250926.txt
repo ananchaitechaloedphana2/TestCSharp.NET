@@ -1,0 +1,942 @@
+2025-09-26 09:34:03.574 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 09:34:03.595 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 09:34:03.663 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 09:34:03.663 +07:00 [INF] Hosting environment: Development
+2025-09-26 09:34:03.663 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 09:34:04.273 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-09-26 09:34:04.408 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 404 0 null 138.136ms
+2025-09-26 09:34:04.410 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/, Response status code: 404
+2025-09-26 09:34:08.039 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 09:34:08.052 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 12.7091ms
+2025-09-26 09:34:19.198 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 09:34:19.266 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 67.8892ms
+2025-09-26 09:34:19.304 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 09:34:19.304 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 09:34:19.305 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 1.5258ms
+2025-09-26 09:34:19.380 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 76.5096ms
+2025-09-26 09:34:19.428 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 09:34:19.450 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.6128ms
+2025-09-26 09:34:38.076 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=13.75&lon=100.5 - null null
+2025-09-26 09:34:38.079 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 09:34:38.105 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 09:34:38.113 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 4.2695ms
+2025-09-26 09:34:38.114 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 09:34:38.117 +07:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: A suitable constructor for type 'DisasterPredictionApi.Services.ExternalDataService' could not be located. Ensure the type is concrete and all parameters of a public constructor are either registered as services or passed as arguments. Also ensure no extraneous arguments are provided.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.FindApplicableConstructor(Type instanceType, Type[] argumentTypes, ConstructorInfoEx[] constructors, ConstructorInfo& matchingConstructor, Nullable`1[]& matchingParameterMap)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactoryInternal(Type instanceType, Type[] argumentTypes, ParameterExpression& provider, ParameterExpression& argumentArray, Expression& factoryExpressionBody)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactory(Type instanceType, Type[] argumentTypes)
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.Cache.get_Activator()
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.CreateClient(HttpClient httpClient)
+   at Microsoft.Extensions.DependencyInjection.HttpClientBuilderExtensions.AddTransientHelper[TClient,TImplementation](IServiceProvider s, IHttpClientBuilder builder)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitDisposeCache(ServiceCallSite transientCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method9(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-26 09:34:38.146 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=13.75&lon=100.5 - 500 null text/plain; charset=utf-8 69.7419ms
+2025-09-26 09:34:54.239 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/ExternalData/earthquakes - null null
+2025-09-26 09:34:54.241 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:34:54.246 +07:00 [INF] Route matched with {action = "GetEarthquakes", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEarthquakes() on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 09:34:54.247 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi) in 0.6177ms
+2025-09-26 09:34:54.247 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:34:54.247 +07:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: A suitable constructor for type 'DisasterPredictionApi.Services.ExternalDataService' could not be located. Ensure the type is concrete and all parameters of a public constructor are either registered as services or passed as arguments. Also ensure no extraneous arguments are provided.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.FindApplicableConstructor(Type instanceType, Type[] argumentTypes, ConstructorInfoEx[] constructors, ConstructorInfo& matchingConstructor, Nullable`1[]& matchingParameterMap)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactoryInternal(Type instanceType, Type[] argumentTypes, ParameterExpression& provider, ParameterExpression& argumentArray, Expression& factoryExpressionBody)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactory(Type instanceType, Type[] argumentTypes)
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.Cache.get_Activator()
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.CreateClient(HttpClient httpClient)
+   at Microsoft.Extensions.DependencyInjection.HttpClientBuilderExtensions.AddTransientHelper[TClient,TImplementation](IServiceProvider s, IHttpClientBuilder builder)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method17(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-26 09:34:54.249 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/ExternalData/earthquakes - 500 null text/plain; charset=utf-8 10.1477ms
+2025-09-26 09:35:07.534 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 09:35:07.553 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 09:35:07.614 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 09:35:07.614 +07:00 [INF] Hosting environment: Development
+2025-09-26 09:35:07.614 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 09:35:07.939 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 09:35:08.149 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 214.8288ms
+2025-09-26 09:35:08.251 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 09:35:08.251 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 09:35:08.254 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 2.9895ms
+2025-09-26 09:35:08.279 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.4728ms
+2025-09-26 09:35:08.394 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 09:35:08.405 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.8038ms
+2025-09-26 09:35:37.323 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/disaster/earthquakes - null null
+2025-09-26 09:35:37.346 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/disaster/earthquakes - 404 0 null 21.762ms
+2025-09-26 09:35:37.352 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/api/disaster/earthquakes, Response status code: 404
+2025-09-26 09:36:14.022 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/disaster/weather - null null
+2025-09-26 09:36:14.027 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/disaster/weather - 404 0 null 4.0537ms
+2025-09-26 09:36:14.027 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/api/disaster/weather, Response status code: 404
+2025-09-26 09:36:35.689 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 122
+2025-09-26 09:36:35.690 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 09:36:35.710 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 09:36:35.752 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 09:36:35.761 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 47.6274ms
+2025-09-26 09:36:35.762 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 09:36:35.762 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 73.2834ms
+2025-09-26 09:37:06.299 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 09:37:06.323 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 09:37:06.388 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 09:37:06.389 +07:00 [INF] Hosting environment: Development
+2025-09-26 09:37:06.389 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 09:37:06.514 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 09:37:06.626 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 112.2568ms
+2025-09-26 09:37:06.635 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 09:37:06.635 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 09:37:06.640 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 5.0652ms
+2025-09-26 09:37:06.664 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 29.0637ms
+2025-09-26 09:37:06.718 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 09:37:06.735 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.012ms
+2025-09-26 09:37:16.527 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 09:37:16.538 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 10.9885ms
+2025-09-26 09:37:16.555 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 09:37:16.555 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 09:37:16.555 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 0.459ms
+2025-09-26 09:37:16.567 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 12.6168ms
+2025-09-26 09:37:16.614 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 09:37:16.625 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.3241ms
+2025-09-26 09:37:43.952 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 122
+2025-09-26 09:37:43.957 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 09:37:43.983 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 09:37:44.023 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 09:37:44.033 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 45.094ms
+2025-09-26 09:37:44.033 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 09:37:44.033 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 81.5271ms
+2025-09-26 09:37:47.785 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 122
+2025-09-26 09:37:47.788 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 09:37:47.789 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 09:37:47.790 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 09:37:47.790 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 1.4599ms
+2025-09-26 09:37:47.790 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 09:37:47.790 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 5.4519ms
+2025-09-26 09:37:50.528 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 122
+2025-09-26 09:37:50.529 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 09:37:50.529 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 09:37:50.531 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 09:37:50.531 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 2.0516ms
+2025-09-26 09:37:50.531 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 09:37:50.531 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 2.8741ms
+2025-09-26 09:37:59.885 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/disaster/earthquakes - null null
+2025-09-26 09:37:59.886 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/disaster/earthquakes - 404 0 null 0.9479ms
+2025-09-26 09:37:59.887 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/api/disaster/earthquakes, Response status code: 404
+2025-09-26 09:38:02.907 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/disaster/weather - null null
+2025-09-26 09:38:02.908 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/disaster/weather - 404 0 null 0.4809ms
+2025-09-26 09:38:02.908 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/api/disaster/weather, Response status code: 404
+2025-09-26 09:38:47.049 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/externalData/earthquakes - null null
+2025-09-26 09:38:47.050 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:38:47.055 +07:00 [INF] Route matched with {action = "GetEarthquakes", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEarthquakes() on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 09:38:47.060 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi) in 4.2577ms
+2025-09-26 09:38:47.060 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:38:47.062 +07:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: A suitable constructor for type 'DisasterPredictionApi.Services.ExternalDataService' could not be located. Ensure the type is concrete and all parameters of a public constructor are either registered as services or passed as arguments. Also ensure no extraneous arguments are provided.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.FindApplicableConstructor(Type instanceType, Type[] argumentTypes, ConstructorInfoEx[] constructors, ConstructorInfo& matchingConstructor, Nullable`1[]& matchingParameterMap)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactoryInternal(Type instanceType, Type[] argumentTypes, ParameterExpression& provider, ParameterExpression& argumentArray, Expression& factoryExpressionBody)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactory(Type instanceType, Type[] argumentTypes)
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.Cache.get_Activator()
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.CreateClient(HttpClient httpClient)
+   at Microsoft.Extensions.DependencyInjection.HttpClientBuilderExtensions.AddTransientHelper[TClient,TImplementation](IServiceProvider s, IHttpClientBuilder builder)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitDisposeCache(ServiceCallSite transientCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method11(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-26 09:38:47.075 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/externalData/earthquakes - 500 null text/plain; charset=utf-8 26.0062ms
+2025-09-26 09:38:56.016 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/externaldata/earthquakes - null null
+2025-09-26 09:38:56.017 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:38:56.017 +07:00 [INF] Route matched with {action = "GetEarthquakes", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEarthquakes() on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 09:38:56.017 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi) in 0.449ms
+2025-09-26 09:38:56.018 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:38:56.018 +07:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: A suitable constructor for type 'DisasterPredictionApi.Services.ExternalDataService' could not be located. Ensure the type is concrete and all parameters of a public constructor are either registered as services or passed as arguments. Also ensure no extraneous arguments are provided.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.FindApplicableConstructor(Type instanceType, Type[] argumentTypes, ConstructorInfoEx[] constructors, ConstructorInfo& matchingConstructor, Nullable`1[]& matchingParameterMap)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactoryInternal(Type instanceType, Type[] argumentTypes, ParameterExpression& provider, ParameterExpression& argumentArray, Expression& factoryExpressionBody)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactory(Type instanceType, Type[] argumentTypes)
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.Cache.get_Activator()
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.CreateClient(HttpClient httpClient)
+   at Microsoft.Extensions.DependencyInjection.HttpClientBuilderExtensions.AddTransientHelper[TClient,TImplementation](IServiceProvider s, IHttpClientBuilder builder)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitDisposeCache(ServiceCallSite transientCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method11(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-26 09:38:56.019 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/externaldata/earthquakes - 500 null text/plain; charset=utf-8 2.5531ms
+2025-09-26 09:39:00.927 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/externalData/weather - null null
+2025-09-26 09:39:00.927 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 09:39:00.935 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 09:39:00.935 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 0.4174ms
+2025-09-26 09:39:00.935 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 09:39:00.935 +07:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: A suitable constructor for type 'DisasterPredictionApi.Services.ExternalDataService' could not be located. Ensure the type is concrete and all parameters of a public constructor are either registered as services or passed as arguments. Also ensure no extraneous arguments are provided.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.FindApplicableConstructor(Type instanceType, Type[] argumentTypes, ConstructorInfoEx[] constructors, ConstructorInfo& matchingConstructor, Nullable`1[]& matchingParameterMap)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactoryInternal(Type instanceType, Type[] argumentTypes, ParameterExpression& provider, ParameterExpression& argumentArray, Expression& factoryExpressionBody)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactory(Type instanceType, Type[] argumentTypes)
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.Cache.get_Activator()
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.CreateClient(HttpClient httpClient)
+   at Microsoft.Extensions.DependencyInjection.HttpClientBuilderExtensions.AddTransientHelper[TClient,TImplementation](IServiceProvider s, IHttpClientBuilder builder)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitDisposeCache(ServiceCallSite transientCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method19(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-26 09:39:00.936 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/externalData/weather - 500 null text/plain; charset=utf-8 9.3073ms
+2025-09-26 09:45:58.115 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/ExternalData/weather?lat=13.75&lon=100.50 - null null
+2025-09-26 09:45:58.116 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 09:45:58.117 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 09:45:58.118 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 0.805ms
+2025-09-26 09:45:58.118 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 09:45:58.118 +07:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: A suitable constructor for type 'DisasterPredictionApi.Services.ExternalDataService' could not be located. Ensure the type is concrete and all parameters of a public constructor are either registered as services or passed as arguments. Also ensure no extraneous arguments are provided.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.FindApplicableConstructor(Type instanceType, Type[] argumentTypes, ConstructorInfoEx[] constructors, ConstructorInfo& matchingConstructor, Nullable`1[]& matchingParameterMap)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactoryInternal(Type instanceType, Type[] argumentTypes, ParameterExpression& provider, ParameterExpression& argumentArray, Expression& factoryExpressionBody)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactory(Type instanceType, Type[] argumentTypes)
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.Cache.get_Activator()
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.CreateClient(HttpClient httpClient)
+   at Microsoft.Extensions.DependencyInjection.HttpClientBuilderExtensions.AddTransientHelper[TClient,TImplementation](IServiceProvider s, IHttpClientBuilder builder)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitDisposeCache(ServiceCallSite transientCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method19(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-26 09:45:58.119 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/ExternalData/weather?lat=13.75&lon=100.50 - 500 null text/plain; charset=utf-8 4.8203ms
+2025-09-26 09:46:22.345 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/ExternalData/earthquakes - null null
+2025-09-26 09:46:22.346 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:46:22.346 +07:00 [INF] Route matched with {action = "GetEarthquakes", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEarthquakes() on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 09:46:22.346 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi) in 0.2881ms
+2025-09-26 09:46:22.346 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:46:22.346 +07:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: A suitable constructor for type 'DisasterPredictionApi.Services.ExternalDataService' could not be located. Ensure the type is concrete and all parameters of a public constructor are either registered as services or passed as arguments. Also ensure no extraneous arguments are provided.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.FindApplicableConstructor(Type instanceType, Type[] argumentTypes, ConstructorInfoEx[] constructors, ConstructorInfo& matchingConstructor, Nullable`1[]& matchingParameterMap)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactoryInternal(Type instanceType, Type[] argumentTypes, ParameterExpression& provider, ParameterExpression& argumentArray, Expression& factoryExpressionBody)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactory(Type instanceType, Type[] argumentTypes)
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.Cache.get_Activator()
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.CreateClient(HttpClient httpClient)
+   at Microsoft.Extensions.DependencyInjection.HttpClientBuilderExtensions.AddTransientHelper[TClient,TImplementation](IServiceProvider s, IHttpClientBuilder builder)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitDisposeCache(ServiceCallSite transientCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method11(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-26 09:46:22.347 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/ExternalData/earthquakes - 500 null text/plain; charset=utf-8 1.7659ms
+2025-09-26 09:46:59.032 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 09:46:59.055 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 09:46:59.133 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 09:46:59.134 +07:00 [INF] Hosting environment: Development
+2025-09-26 09:46:59.134 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 09:46:59.574 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 09:46:59.664 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 90.0362ms
+2025-09-26 09:46:59.673 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 09:46:59.673 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 09:46:59.677 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 3.6719ms
+2025-09-26 09:46:59.693 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.648ms
+2025-09-26 09:46:59.857 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 09:46:59.863 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.8471ms
+2025-09-26 09:47:10.022 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 09:47:10.059 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 09:47:10.133 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 09:47:10.133 +07:00 [INF] Hosting environment: Development
+2025-09-26 09:47:10.133 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 09:47:10.847 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-09-26 09:47:10.980 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 404 0 null 150.8341ms
+2025-09-26 09:47:10.984 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/, Response status code: 404
+2025-09-26 09:47:29.786 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 09:47:29.806 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 09:47:29.869 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 09:47:29.870 +07:00 [INF] Hosting environment: Development
+2025-09-26 09:47:29.870 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 09:47:30.282 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-09-26 09:47:30.362 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 404 0 null 82.0024ms
+2025-09-26 09:47:30.365 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/, Response status code: 404
+2025-09-26 09:47:49.346 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/ExternalData/earthquakes - null null
+2025-09-26 09:47:49.351 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:47:49.374 +07:00 [INF] Route matched with {action = "GetEarthquakes", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEarthquakes() on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 09:47:49.381 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi) in 4.9055ms
+2025-09-26 09:47:49.382 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:47:49.385 +07:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: A suitable constructor for type 'DisasterPredictionApi.Services.ExternalDataService' could not be located. Ensure the type is concrete and all parameters of a public constructor are either registered as services or passed as arguments. Also ensure no extraneous arguments are provided.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.FindApplicableConstructor(Type instanceType, Type[] argumentTypes, ConstructorInfoEx[] constructors, ConstructorInfo& matchingConstructor, Nullable`1[]& matchingParameterMap)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactoryInternal(Type instanceType, Type[] argumentTypes, ParameterExpression& provider, ParameterExpression& argumentArray, Expression& factoryExpressionBody)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactory(Type instanceType, Type[] argumentTypes)
+   at System.Threading.LazyInitializer.EnsureInitializedCore[T](T& target, Boolean& initialized, Object& syncLock, Func`1 valueFactory)
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.Cache.get_Activator()
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.CreateClient(HttpClient httpClient)
+   at Microsoft.Extensions.DependencyInjection.HttpClientBuilderExtensions.AddTransientHelper[TClient,TImplementation](IServiceProvider s, IHttpClientBuilder builder)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitFactory(FactoryCallSite factoryCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitDisposeCache(ServiceCallSite transientCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method9(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-26 09:47:49.400 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/ExternalData/earthquakes - 500 null text/plain; charset=utf-8 53.9331ms
+2025-09-26 09:54:25.205 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 09:54:25.225 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 09:54:25.288 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 09:54:25.289 +07:00 [INF] Hosting environment: Development
+2025-09-26 09:54:25.289 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 09:54:25.462 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 09:54:25.552 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 90.0534ms
+2025-09-26 09:54:25.558 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 09:54:25.558 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 09:54:25.563 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 5.1137ms
+2025-09-26 09:54:25.580 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 22.0504ms
+2025-09-26 09:54:25.747 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 09:54:25.753 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.4521ms
+2025-09-26 09:54:33.920 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/ExternalData/earthquakes - null null
+2025-09-26 09:54:33.927 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:54:33.961 +07:00 [INF] Route matched with {action = "GetEarthquakes", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEarthquakes() on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 09:54:48.455 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi) in 14490.8918ms
+2025-09-26 09:54:48.456 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:54:48.460 +07:00 [ERR] An unhandled exception has occurred while executing the request.
+StackExchange.Redis.RedisConnectionException: The message timed out in the backlog attempting to send because no connection became available (5000ms) - Last Connection Exception: It was not possible to connect to the redis server(s) localhost:6379/Interactive. ConnectTimeout, command=HMGET, timeout: 5000, inst: 0, qu: 0, qs: 0, aw: False, bw: CheckingForTimeout, rs: NotStarted, ws: Idle, in: 0, last-in: 0, cur-in: 0, sync-ops: 0, async-ops: 1, serverEndpoint: localhost:6379, conn-sec: n/a, aoc: 0, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-PKV49NM7(SE.Redis-v2.9.17.8862), IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=0,Free=32767,Min=8,Max=32767), POOL: (Threads=7,QueuedItems=0,CompletedItems=271,Timers=7), v: 2.9.17.8862 (Please take a look at this article for some common client-side issues that can cause timeouts: https://stackexchange.github.io/StackExchange.Redis/Timeouts)
+ ---> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s) localhost:6379/Interactive. ConnectTimeout
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Microsoft.Extensions.Caching.Distributed.DistributedCacheExtensions.GetStringAsync(IDistributedCache cache, String key, CancellationToken token)
+   at DisasterPredictionApi.Services.ExternalDataService.GetEarthquakeDataAsync() in C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)\Services\ExternalDataService.cs:line 64
+   at DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes() in C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)\Controllers\ExternalDataController.cs:line 38
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-26 09:54:48.499 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/ExternalData/earthquakes - 500 null text/plain; charset=utf-8 14578.6918ms
+2025-09-26 09:55:51.601 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/ExternalData/weather?lat=13.75&lon=100.50 - null null
+2025-09-26 09:55:51.606 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 09:55:51.617 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 09:55:57.433 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 5816.0518ms
+2025-09-26 09:55:57.434 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 09:55:57.434 +07:00 [ERR] An unhandled exception has occurred while executing the request.
+StackExchange.Redis.RedisConnectionException: The message timed out in the backlog attempting to send because no connection became available (5000ms) - Last Connection Exception: It was not possible to connect to the redis server(s) localhost:6379/Interactive. ConnectTimeout, command=HMGET, timeout: 5000, inst: 0, qu: 0, qs: 0, aw: False, bw: CheckingForTimeout, last-in: 0, cur-in: 0, sync-ops: 0, async-ops: 2, serverEndpoint: localhost:6379, conn-sec: n/a, aoc: 0, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-PKV49NM7(SE.Redis-v2.9.17.8862), IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), POOL: (Threads=5,QueuedItems=0,CompletedItems=577,Timers=3), v: 2.9.17.8862 (Please take a look at this article for some common client-side issues that can cause timeouts: https://stackexchange.github.io/StackExchange.Redis/Timeouts)
+ ---> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s) localhost:6379/Interactive. ConnectTimeout
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Microsoft.Extensions.Caching.Distributed.DistributedCacheExtensions.GetStringAsync(IDistributedCache cache, String key, CancellationToken token)
+   at DisasterPredictionApi.Services.ExternalDataService.GetWeatherDataAsync(Double lat, Double lon) in C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)\Services\ExternalDataService.cs:line 34
+   at DisasterPredictionApi.Controllers.ExternalDataController.GetWeather(Double lat, Double lon) in C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)\Controllers\ExternalDataController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-26 09:55:57.437 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/ExternalData/weather?lat=13.75&lon=100.50 - 500 null text/plain; charset=utf-8 5836.2116ms
+2025-09-26 09:57:29.304 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 09:57:29.326 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 09:57:29.389 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 09:57:29.389 +07:00 [INF] Hosting environment: Development
+2025-09-26 09:57:29.389 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 09:57:29.551 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 09:57:29.642 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 91.6968ms
+2025-09-26 09:57:29.644 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 09:57:29.644 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 09:57:29.651 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 5.9352ms
+2025-09-26 09:57:29.668 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 23.4534ms
+2025-09-26 09:57:29.843 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 09:57:29.849 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.9987ms
+2025-09-26 09:57:34.638 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 09:57:34.658 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 09:57:34.720 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 09:57:34.721 +07:00 [INF] Hosting environment: Development
+2025-09-26 09:57:34.721 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 09:57:35.021 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 09:57:35.115 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 94.9151ms
+2025-09-26 09:57:35.158 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 09:57:35.158 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 09:57:35.160 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 2.2656ms
+2025-09-26 09:57:35.177 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.0164ms
+2025-09-26 09:57:35.209 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 09:57:35.215 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.1627ms
+2025-09-26 09:57:42.194 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/ExternalData/earthquakes - null null
+2025-09-26 09:57:42.201 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:57:42.234 +07:00 [INF] Route matched with {action = "GetEarthquakes", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEarthquakes() on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 09:57:56.641 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi) in 14403.6522ms
+2025-09-26 09:57:56.642 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 09:57:56.645 +07:00 [ERR] An unhandled exception has occurred while executing the request.
+StackExchange.Redis.RedisConnectionException: The message timed out in the backlog attempting to send because no connection became available (5000ms) - Last Connection Exception: It was not possible to connect to the redis server(s) localhost:6379/Interactive. ConnectTimeout, command=HMGET, timeout: 5000, inst: 0, qu: 0, qs: 0, aw: False, bw: CheckingForTimeout, rs: NotStarted, ws: Idle, in: 0, last-in: 0, cur-in: 0, sync-ops: 0, async-ops: 1, serverEndpoint: localhost:6379, conn-sec: n/a, aoc: 0, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-PKV49NM7(SE.Redis-v2.9.17.8862), IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=0,Free=32767,Min=8,Max=32767), POOL: (Threads=7,QueuedItems=0,CompletedItems=254,Timers=7), v: 2.9.17.8862 (Please take a look at this article for some common client-side issues that can cause timeouts: https://stackexchange.github.io/StackExchange.Redis/Timeouts)
+ ---> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s) localhost:6379/Interactive. ConnectTimeout
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Microsoft.Extensions.Caching.Distributed.DistributedCacheExtensions.GetStringAsync(IDistributedCache cache, String key, CancellationToken token)
+   at DisasterPredictionApi.Services.ExternalDataService.GetEarthquakeDataAsync() in C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)\Services\ExternalDataService.cs:line 64
+   at DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes() in C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)\Controllers\ExternalDataController.cs:line 38
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-09-26 09:57:56.676 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/ExternalData/earthquakes - 500 null text/plain; charset=utf-8 14482.1453ms
+2025-09-26 10:03:52.043 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 10:03:52.073 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 10:03:52.135 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 10:03:52.150 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 10:03:52.151 +07:00 [INF] Hosting environment: Development
+2025-09-26 10:03:52.151 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 10:03:52.230 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 96.2817ms
+2025-09-26 10:03:52.349 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 10:03:52.349 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 10:03:52.354 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 4.9075ms
+2025-09-26 10:03:52.368 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.2464ms
+2025-09-26 10:03:52.446 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 10:03:52.453 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.3304ms
+2025-09-26 10:03:54.123 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 10:03:54.131 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 7.5667ms
+2025-09-26 10:03:54.142 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 10:03:54.144 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 10:03:54.151 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 6.1154ms
+2025-09-26 10:03:54.161 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.639ms
+2025-09-26 10:03:54.223 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 10:03:54.230 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.4353ms
+2025-09-26 10:04:22.918 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/ExternalData/earthquakes - null null
+2025-09-26 10:04:22.925 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 10:04:22.947 +07:00 [INF] Route matched with {action = "GetEarthquakes", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEarthquakes() on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 10:04:22.960 +07:00 [INF] Start processing HTTP request GET https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+2025-09-26 10:04:22.963 +07:00 [INF] Sending HTTP request GET https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+2025-09-26 10:04:23.823 +07:00 [INF] Received HTTP response headers after 857.2451ms - 200
+2025-09-26 10:04:23.825 +07:00 [INF] End processing HTTP request after 868.7887ms - 200
+2025-09-26 10:04:24.282 +07:00 [INF] 🌎 Earthquake data fetched from USGS API.
+2025-09-26 10:04:24.303 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Text.Json.JsonDocument'.
+2025-09-26 10:04:24.335 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi) in 1382.4804ms
+2025-09-26 10:04:24.337 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetEarthquakes (DisasterPredictionApi)'
+2025-09-26 10:04:24.339 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/ExternalData/earthquakes - 200 null application/json; charset=utf-8 1420.7664ms
+2025-09-26 10:04:31.519 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/ExternalData/weather?lat=13.75&lon=100.50 - null null
+2025-09-26 10:04:31.524 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 10:04:31.538 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 10:04:31.553 +07:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=13.75&lon=100.5&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 10:04:31.556 +07:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=13.75&lon=100.5&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 10:04:31.768 +07:00 [INF] Received HTTP response headers after 209.5894ms - 200
+2025-09-26 10:04:31.771 +07:00 [INF] End processing HTTP request after 217.4921ms - 200
+2025-09-26 10:04:31.773 +07:00 [INF] 🌍 Weather data fetched from OpenWeather API.
+2025-09-26 10:04:31.775 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Text.Json.JsonDocument'.
+2025-09-26 10:04:31.781 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 241.4462ms
+2025-09-26 10:04:31.782 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 10:04:31.784 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/ExternalData/weather?lat=13.75&lon=100.50 - 200 null application/json; charset=utf-8 264.8111ms
+2025-09-26 10:04:41.198 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Bangkok - null null
+2025-09-26 10:04:41.202 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Bangkok - 404 0 null 3.9053ms
+2025-09-26 10:04:41.205 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/Bangkok, Response status code: 404
+2025-09-26 10:04:55.691 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 10:04:55.698 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 6.5899ms
+2025-09-26 10:04:55.729 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 10:04:55.730 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 10:04:55.739 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 8.9626ms
+2025-09-26 10:04:55.744 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 14.7059ms
+2025-09-26 10:04:55.806 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 10:04:55.820 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.6156ms
+2025-09-26 10:05:02.603 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=13.75&lon=100.5 - null null
+2025-09-26 10:05:02.606 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 10:05:02.607 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 10:05:02.611 +07:00 [INF] ✅ Weather data loaded from cache.
+2025-09-26 10:05:02.612 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Text.Json.JsonDocument'.
+2025-09-26 10:05:02.615 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 5.5627ms
+2025-09-26 10:05:02.616 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 10:05:02.617 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=13.75&lon=100.5 - 200 null application/json; charset=utf-8 13.8937ms
+2025-09-26 10:05:07.745 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=13.75&lon=100.5 - null null
+2025-09-26 10:05:07.747 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 10:05:07.748 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 10:05:07.751 +07:00 [INF] ✅ Weather data loaded from cache.
+2025-09-26 10:05:07.751 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Text.Json.JsonDocument'.
+2025-09-26 10:05:07.753 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 2.821ms
+2025-09-26 10:05:07.755 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 10:05:07.756 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=13.75&lon=100.5 - 200 null application/json; charset=utf-8 10.8497ms
+2025-09-26 10:08:06.343 +07:00 [INF] Request starting HTTP/2 POST https://localhost:5001/api/Alerts/send - application/json 208
+2025-09-26 10:08:06.346 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.AlertsController.SendAlert (DisasterPredictionApi)'
+2025-09-26 10:08:06.350 +07:00 [INF] Route matched with {action = "SendAlert", controller = "Alerts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SendAlert(DisasterPredictionApi.Models.Alert) on controller DisasterPredictionApi.Controllers.AlertsController (DisasterPredictionApi).
+2025-09-26 10:08:06.386 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Alert'.
+2025-09-26 10:08:06.390 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.AlertsController.SendAlert (DisasterPredictionApi) in 37.9526ms
+2025-09-26 10:08:06.391 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.AlertsController.SendAlert (DisasterPredictionApi)'
+2025-09-26 10:08:06.394 +07:00 [INF] Request finished HTTP/2 POST https://localhost:5001/api/Alerts/send - 200 null application/json; charset=utf-8 51.078ms
+2025-09-26 10:09:04.657 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/alerts/send - application/json 137
+2025-09-26 10:09:04.660 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.AlertsController.SendAlert (DisasterPredictionApi)'
+2025-09-26 10:09:04.662 +07:00 [INF] Route matched with {action = "SendAlert", controller = "Alerts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SendAlert(DisasterPredictionApi.Models.Alert) on controller DisasterPredictionApi.Controllers.AlertsController (DisasterPredictionApi).
+2025-09-26 10:09:04.664 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Alert'.
+2025-09-26 10:09:04.665 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.AlertsController.SendAlert (DisasterPredictionApi) in 1.8919ms
+2025-09-26 10:09:04.666 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.AlertsController.SendAlert (DisasterPredictionApi)'
+2025-09-26 10:09:04.668 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/alerts/send - 200 null application/json; charset=utf-8 10.9353ms
+2025-09-26 10:10:30.900 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/alerts/send - application/json 210
+2025-09-26 10:10:30.905 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.AlertsController.SendAlert (DisasterPredictionApi)'
+2025-09-26 10:10:30.906 +07:00 [INF] Route matched with {action = "SendAlert", controller = "Alerts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SendAlert(DisasterPredictionApi.Models.Alert) on controller DisasterPredictionApi.Controllers.AlertsController (DisasterPredictionApi).
+2025-09-26 10:10:30.911 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Alert'.
+2025-09-26 10:10:30.913 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.AlertsController.SendAlert (DisasterPredictionApi) in 3.3688ms
+2025-09-26 10:10:30.915 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.AlertsController.SendAlert (DisasterPredictionApi)'
+2025-09-26 10:10:30.917 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/alerts/send - 200 null application/json; charset=utf-8 17.262ms
+2025-09-26 10:18:51.838 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 10:18:51.865 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 10:18:51.966 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 10:18:51.966 +07:00 [INF] Hosting environment: Development
+2025-09-26 10:18:51.967 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 10:18:52.043 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 10:18:52.143 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 101.3961ms
+2025-09-26 10:18:52.264 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 10:18:52.264 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 10:18:52.268 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 4.2525ms
+2025-09-26 10:18:52.283 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.5124ms
+2025-09-26 10:18:52.380 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 10:18:52.389 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.9488ms
+2025-09-26 10:18:53.605 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-09-26 10:18:53.622 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 404 0 null 16.5542ms
+2025-09-26 10:18:53.636 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/, Response status code: 404
+2025-09-26 10:19:22.740 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/alertsettings - application/json 74
+2025-09-26 10:19:22.746 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 10:19:22.769 +07:00 [INF] Route matched with {action = "AddAlertSetting", controller = "AlertSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddAlertSetting(DisasterPredictionApi.Models.AlertSetting) on controller DisasterPredictionApi.Controllers.AlertSettingsController (DisasterPredictionApi).
+2025-09-26 10:19:22.807 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.AlertSetting'.
+2025-09-26 10:19:22.815 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi) in 39.324ms
+2025-09-26 10:19:22.816 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 10:19:22.816 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/alertsettings - 200 null application/json; charset=utf-8 76.5181ms
+2025-09-26 10:19:30.804 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/alertsettings - application/json 74
+2025-09-26 10:19:30.809 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 10:19:30.810 +07:00 [INF] Route matched with {action = "AddAlertSetting", controller = "AlertSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddAlertSetting(DisasterPredictionApi.Models.AlertSetting) on controller DisasterPredictionApi.Controllers.AlertSettingsController (DisasterPredictionApi).
+2025-09-26 10:19:30.817 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.AlertSetting'.
+2025-09-26 10:19:30.819 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi) in 4.4392ms
+2025-09-26 10:19:30.822 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 10:19:30.823 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/alertsettings - 200 null application/json; charset=utf-8 19.2162ms
+2025-09-26 10:21:05.482 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 10:21:05.508 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 10:21:05.575 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 10:21:05.576 +07:00 [INF] Hosting environment: Development
+2025-09-26 10:21:05.576 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 10:21:05.971 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-09-26 10:21:06.076 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 404 0 null 107.3072ms
+2025-09-26 10:21:06.083 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/, Response status code: 404
+2025-09-26 10:21:33.087 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/alertsettings - application/json 149
+2025-09-26 10:21:33.095 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 10:21:33.121 +07:00 [INF] Route matched with {action = "AddAlertSetting", controller = "AlertSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddAlertSetting(DisasterPredictionApi.Models.AlertSetting) on controller DisasterPredictionApi.Controllers.AlertSettingsController (DisasterPredictionApi).
+2025-09-26 10:21:33.171 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.AlertSetting'.
+2025-09-26 10:21:33.182 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi) in 54.9342ms
+2025-09-26 10:21:33.182 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 10:21:33.185 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/alertsettings - 200 null application/json; charset=utf-8 98.1287ms
+2025-09-26 10:21:55.162 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/alertsettings - application/json 149
+2025-09-26 10:21:55.167 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 10:21:55.168 +07:00 [INF] Route matched with {action = "AddAlertSetting", controller = "AlertSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddAlertSetting(DisasterPredictionApi.Models.AlertSetting) on controller DisasterPredictionApi.Controllers.AlertSettingsController (DisasterPredictionApi).
+2025-09-26 10:21:55.174 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.AlertSetting'.
+2025-09-26 10:21:55.176 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi) in 4.059ms
+2025-09-26 10:21:55.178 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 10:21:55.179 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/alertsettings - 200 null application/json; charset=utf-8 17.4723ms
+2025-09-26 10:38:28.100 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 10:38:28.126 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 10:38:28.190 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 10:38:28.192 +07:00 [INF] Hosting environment: Development
+2025-09-26 10:38:28.192 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 10:38:28.423 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-09-26 10:38:28.523 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 404 0 null 100.7701ms
+2025-09-26 10:38:28.527 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/, Response status code: 404
+2025-09-26 10:38:47.926 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 122
+2025-09-26 10:38:47.932 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:38:47.954 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 10:38:47.995 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 10:38:48.004 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 46.4389ms
+2025-09-26 10:38:48.006 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:38:48.009 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 82.3003ms
+2025-09-26 10:38:54.977 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 10:38:55.067 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 89.4205ms
+2025-09-26 10:38:55.086 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 10:38:55.086 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 10:38:55.098 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 11.7507ms
+2025-09-26 10:38:55.148 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 62.3928ms
+2025-09-26 10:38:55.468 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 10:38:55.481 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.5611ms
+2025-09-26 10:39:38.695 +07:00 [INF] Request starting HTTP/2 POST https://localhost:5001/api/Regions - application/json 148
+2025-09-26 10:39:38.698 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:39:38.699 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 10:39:38.704 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 10:39:38.706 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 3.8764ms
+2025-09-26 10:39:38.707 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:39:38.708 +07:00 [INF] Request finished HTTP/2 POST https://localhost:5001/api/Regions - 200 null application/json; charset=utf-8 12.9595ms
+2025-09-26 10:40:24.607 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/disasterrisks - application/json 140
+2025-09-26 10:40:24.609 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:40:24.612 +07:00 [INF] Route matched with {action = "GetRisks", controller = "DisasterRisks"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetRisks() on controller DisasterPredictionApi.Controllers.DisasterRisksController (DisasterPredictionApi).
+2025-09-26 10:40:24.615 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DisasterPredictionApi.Models.DisasterRiskReport, DisasterPredictionApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-26 10:40:24.619 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi) in 3.9587ms
+2025-09-26 10:40:24.621 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:40:24.622 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/disasterrisks - 200 null application/json; charset=utf-8 15.5039ms
+2025-09-26 10:40:36.193 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/disasterrisks - application/json 140
+2025-09-26 10:40:36.195 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:40:36.196 +07:00 [INF] Route matched with {action = "GetRisks", controller = "DisasterRisks"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetRisks() on controller DisasterPredictionApi.Controllers.DisasterRisksController (DisasterPredictionApi).
+2025-09-26 10:40:36.198 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DisasterPredictionApi.Models.DisasterRiskReport, DisasterPredictionApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-26 10:40:36.201 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi) in 3.5789ms
+2025-09-26 10:40:36.202 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:40:36.204 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/disasterrisks - 200 null application/json; charset=utf-8 10.1527ms
+2025-09-26 10:40:38.826 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/disasterrisks - application/json 140
+2025-09-26 10:40:38.828 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:40:38.829 +07:00 [INF] Route matched with {action = "GetRisks", controller = "DisasterRisks"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetRisks() on controller DisasterPredictionApi.Controllers.DisasterRisksController (DisasterPredictionApi).
+2025-09-26 10:40:38.834 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DisasterPredictionApi.Models.DisasterRiskReport, DisasterPredictionApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-26 10:40:38.836 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi) in 2.0917ms
+2025-09-26 10:40:38.842 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:40:38.843 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/disasterrisks - 200 null application/json; charset=utf-8 17.8036ms
+2025-09-26 10:40:43.297 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 122
+2025-09-26 10:40:43.299 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:40:43.300 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 10:40:43.302 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 10:40:43.304 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 2.6917ms
+2025-09-26 10:40:43.306 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:40:43.308 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 11.6862ms
+2025-09-26 10:40:43.982 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 122
+2025-09-26 10:40:43.986 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:40:43.988 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 10:40:43.992 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 10:40:43.993 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 2.8945ms
+2025-09-26 10:40:43.995 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:40:43.996 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 13.1669ms
+2025-09-26 10:40:46.915 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/disasterrisks - application/json 140
+2025-09-26 10:40:46.917 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:40:46.918 +07:00 [INF] Route matched with {action = "GetRisks", controller = "DisasterRisks"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetRisks() on controller DisasterPredictionApi.Controllers.DisasterRisksController (DisasterPredictionApi).
+2025-09-26 10:40:46.919 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DisasterPredictionApi.Models.DisasterRiskReport, DisasterPredictionApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-26 10:40:46.922 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi) in 2.791ms
+2025-09-26 10:40:46.924 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:40:46.925 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/disasterrisks - 200 null application/json; charset=utf-8 10.5462ms
+2025-09-26 10:40:59.867 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/disasterrisks - application/json 143
+2025-09-26 10:40:59.869 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:40:59.870 +07:00 [INF] Route matched with {action = "GetRisks", controller = "DisasterRisks"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetRisks() on controller DisasterPredictionApi.Controllers.DisasterRisksController (DisasterPredictionApi).
+2025-09-26 10:40:59.876 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DisasterPredictionApi.Models.DisasterRiskReport, DisasterPredictionApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-26 10:40:59.877 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi) in 1.5376ms
+2025-09-26 10:40:59.883 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:40:59.884 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/disasterrisks - 200 null application/json; charset=utf-8 17.7735ms
+2025-09-26 10:45:05.590 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=18.78378&lon=100.77899 - null null
+2025-09-26 10:45:05.593 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 10:45:05.601 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 10:45:05.620 +07:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=18.78378&lon=100.77899&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 10:45:05.624 +07:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=18.78378&lon=100.77899&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 10:45:05.850 +07:00 [INF] Received HTTP response headers after 219.745ms - 200
+2025-09-26 10:45:05.853 +07:00 [INF] End processing HTTP request after 234.8731ms - 200
+2025-09-26 10:45:05.857 +07:00 [INF] 🌍 Weather data fetched from OpenWeather API.
+2025-09-26 10:45:05.860 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Text.Json.JsonDocument'.
+2025-09-26 10:45:05.870 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 265.9953ms
+2025-09-26 10:45:05.872 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 10:45:05.873 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=18.78378&lon=100.77899 - 200 null application/json; charset=utf-8 283.3911ms
+2025-09-26 10:46:55.298 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=35.8592948&lon=104.1361118 - null null
+2025-09-26 10:46:55.302 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 10:46:55.303 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 10:46:55.305 +07:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=35.8592948&lon=104.1361118&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 10:46:55.306 +07:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=35.8592948&lon=104.1361118&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 10:46:55.527 +07:00 [INF] Received HTTP response headers after 220.0928ms - 200
+2025-09-26 10:46:55.528 +07:00 [INF] End processing HTTP request after 222.6743ms - 200
+2025-09-26 10:46:55.529 +07:00 [INF] 🌍 Weather data fetched from OpenWeather API.
+2025-09-26 10:46:55.530 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Text.Json.JsonDocument'.
+2025-09-26 10:46:55.531 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 226.4086ms
+2025-09-26 10:46:55.533 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 10:46:55.534 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=35.8592948&lon=104.1361118 - 200 null application/json; charset=utf-8 235.2439ms
+2025-09-26 10:48:20.534 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 139
+2025-09-26 10:48:20.537 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:48:20.539 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 10:48:20.541 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 10:48:20.543 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 2.3703ms
+2025-09-26 10:48:20.546 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:48:20.547 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 12.6775ms
+2025-09-26 10:48:24.335 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 139
+2025-09-26 10:48:24.337 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:48:24.338 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 10:48:24.341 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 10:48:24.343 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 3.0419ms
+2025-09-26 10:48:24.345 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:48:24.345 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 10.9178ms
+2025-09-26 10:48:25.138 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 139
+2025-09-26 10:48:25.142 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:48:25.143 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 10:48:25.145 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 10:48:25.149 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 4.2455ms
+2025-09-26 10:48:25.155 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:48:25.156 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 18.2261ms
+2025-09-26 10:48:25.701 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 139
+2025-09-26 10:48:25.704 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:48:25.705 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 10:48:25.707 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 10:48:25.708 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 1.1891ms
+2025-09-26 10:48:25.710 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:48:25.711 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 10.6579ms
+2025-09-26 10:48:36.554 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 138
+2025-09-26 10:48:36.559 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:48:36.561 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 10:48:36.566 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 10:48:36.568 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 2.9144ms
+2025-09-26 10:48:36.570 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 10:48:36.573 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 18.5229ms
+2025-09-26 10:48:44.842 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/DisasterRisks - null null
+2025-09-26 10:48:44.844 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:48:44.845 +07:00 [INF] Route matched with {action = "GetRisks", controller = "DisasterRisks"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetRisks() on controller DisasterPredictionApi.Controllers.DisasterRisksController (DisasterPredictionApi).
+2025-09-26 10:48:44.847 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DisasterPredictionApi.Models.DisasterRiskReport, DisasterPredictionApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-26 10:48:44.849 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi) in 2.4182ms
+2025-09-26 10:48:44.852 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:48:44.853 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/DisasterRisks - 200 null application/json; charset=utf-8 11.7802ms
+2025-09-26 10:48:51.069 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/DisasterRisks - null null
+2025-09-26 10:48:51.071 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:48:51.072 +07:00 [INF] Route matched with {action = "GetRisks", controller = "DisasterRisks"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetRisks() on controller DisasterPredictionApi.Controllers.DisasterRisksController (DisasterPredictionApi).
+2025-09-26 10:48:51.081 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DisasterPredictionApi.Models.DisasterRiskReport, DisasterPredictionApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-26 10:48:51.083 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi) in 1.5259ms
+2025-09-26 10:48:51.089 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:48:51.092 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/DisasterRisks - 200 null application/json; charset=utf-8 22.9377ms
+2025-09-26 10:48:51.891 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/DisasterRisks - null null
+2025-09-26 10:48:51.894 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:48:51.895 +07:00 [INF] Route matched with {action = "GetRisks", controller = "DisasterRisks"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetRisks() on controller DisasterPredictionApi.Controllers.DisasterRisksController (DisasterPredictionApi).
+2025-09-26 10:48:51.897 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DisasterPredictionApi.Models.DisasterRiskReport, DisasterPredictionApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-26 10:48:51.898 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi) in 1.158ms
+2025-09-26 10:48:51.899 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.DisasterRisksController.GetRisks (DisasterPredictionApi)'
+2025-09-26 10:48:51.900 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/DisasterRisks - 200 null application/json; charset=utf-8 8.4515ms
+2025-09-26 10:52:19.622 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-09-26 10:52:19.636 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 404 0 null 13.5002ms
+2025-09-26 10:52:19.640 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/, Response status code: 404
+2025-09-26 11:01:32.625 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 11:01:32.660 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 11:01:32.738 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 11:01:32.740 +07:00 [INF] Hosting environment: Development
+2025-09-26 11:01:32.741 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 11:01:33.251 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-09-26 11:01:33.576 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 404 0 null 319.4676ms
+2025-09-26 11:01:33.647 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/, Response status code: 404
+2025-09-26 11:01:41.648 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 11:01:41.832 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 183.3647ms
+2025-09-26 11:01:41.852 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 11:01:41.852 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 11:01:41.890 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 38.1188ms
+2025-09-26 11:01:42.012 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 159.5756ms
+2025-09-26 11:01:42.333 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 11:01:42.370 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 37.0934ms
+2025-09-26 11:02:16.459 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 139
+2025-09-26 11:02:16.474 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 11:02:16.533 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 11:02:16.632 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 11:02:16.651 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 110.3573ms
+2025-09-26 11:02:16.653 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 11:02:16.654 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 195.0274ms
+2025-09-26 11:02:32.239 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/regions - application/json 140
+2025-09-26 11:02:32.263 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 11:02:32.280 +07:00 [INF] Route matched with {action = "AddRegion", controller = "Regions"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddRegion(DisasterPredictionApi.Models.Region) on controller DisasterPredictionApi.Controllers.RegionsController (DisasterPredictionApi).
+2025-09-26 11:02:32.301 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.Region'.
+2025-09-26 11:02:32.303 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi) in 14.3036ms
+2025-09-26 11:02:32.323 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.RegionsController.AddRegion (DisasterPredictionApi)'
+2025-09-26 11:02:32.334 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/regions - 200 null application/json; charset=utf-8 94.3038ms
+2025-09-26 11:03:31.597 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/alertsettings - application/json 149
+2025-09-26 11:03:31.606 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 11:03:31.629 +07:00 [INF] Route matched with {action = "AddAlertSetting", controller = "AlertSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddAlertSetting(DisasterPredictionApi.Models.AlertSetting) on controller DisasterPredictionApi.Controllers.AlertSettingsController (DisasterPredictionApi).
+2025-09-26 11:03:31.652 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.AlertSetting'.
+2025-09-26 11:03:31.663 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi) in 31.6094ms
+2025-09-26 11:03:31.685 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 11:03:31.687 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/alertsettings - 200 null application/json; charset=utf-8 90.7186ms
+2025-09-26 11:05:15.260 +07:00 [INF] Now listening on: https://localhost:5001
+2025-09-26 11:05:15.295 +07:00 [INF] Now listening on: http://localhost:5000
+2025-09-26 11:05:15.376 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-26 11:05:15.377 +07:00 [INF] Hosting environment: Development
+2025-09-26 11:05:15.377 +07:00 [INF] Content root path: C:\Users\acer\Desktop\งาน\สมัครงาน\แบบทดสอบประจำตำแหน่ง .𝗡𝗲𝘁 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 (𝗖#) (T.T. Software Solution)
+2025-09-26 11:05:15.712 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2025-09-26 11:05:15.891 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 184.033ms
+2025-09-26 11:05:16.066 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-26 11:05:16.066 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-09-26 11:05:16.072 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 5.4734ms
+2025-09-26 11:05:16.099 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.624ms
+2025-09-26 11:05:16.214 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2025-09-26 11:05:16.227 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.3049ms
+2025-09-26 11:05:25.008 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/alertsettings - application/json 149
+2025-09-26 11:05:25.023 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 11:05:25.098 +07:00 [INF] Route matched with {action = "AddAlertSetting", controller = "AlertSettings"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddAlertSetting(DisasterPredictionApi.Models.AlertSetting) on controller DisasterPredictionApi.Controllers.AlertSettingsController (DisasterPredictionApi).
+2025-09-26 11:05:25.235 +07:00 [INF] Executing OkObjectResult, writing value of type 'DisasterPredictionApi.Models.AlertSetting'.
+2025-09-26 11:05:25.261 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi) in 150.9858ms
+2025-09-26 11:05:25.266 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.AlertSettingsController.AddAlertSetting (DisasterPredictionApi)'
+2025-09-26 11:05:25.273 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/alertsettings - 200 null application/json; charset=utf-8 265.1144ms
+2025-09-26 11:06:21.980 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/ExternalData/weather?lat=35.8592948&lon=104.1361118 - null null
+2025-09-26 11:06:35.696 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 11:06:35.716 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 11:06:35.764 +07:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=35.8592948&lon=104.1361118&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 11:06:35.774 +07:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=35.8592948&lon=104.1361118&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 11:06:36.053 +07:00 [INF] Received HTTP response headers after 273.2386ms - 200
+2025-09-26 11:06:36.057 +07:00 [INF] End processing HTTP request after 294.9961ms - 200
+2025-09-26 11:06:36.066 +07:00 [INF] 🌍 Weather data fetched from OpenWeather API.
+2025-09-26 11:06:36.073 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Text.Json.JsonDocument'.
+2025-09-26 11:06:36.082 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 363.3719ms
+2025-09-26 11:06:36.093 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 11:06:36.104 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/ExternalData/weather?lat=35.8592948&lon=104.1361118 - 200 null application/json; charset=utf-8 14123.4645ms
+2025-09-26 11:07:42.757 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=-9.1951786&lon=-74.9904165 - null null
+2025-09-26 11:07:42.764 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 11:07:42.768 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 11:07:42.777 +07:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=-9.1951786&lon=-74.9904165&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 11:07:42.785 +07:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=-9.1951786&lon=-74.9904165&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 11:07:43.013 +07:00 [INF] Received HTTP response headers after 223.9657ms - 200
+2025-09-26 11:07:43.014 +07:00 [INF] End processing HTTP request after 237.1478ms - 200
+2025-09-26 11:07:43.016 +07:00 [INF] 🌍 Weather data fetched from OpenWeather API.
+2025-09-26 11:07:43.018 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Text.Json.JsonDocument'.
+2025-09-26 11:07:43.020 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 246.7955ms
+2025-09-26 11:07:43.023 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 11:07:43.033 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=-9.1951786&lon=-74.9904165 - 200 null application/json; charset=utf-8 275.5075ms
+2025-09-26 11:08:32.298 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=13.03887&lon=101.490104 - null null
+2025-09-26 11:08:32.301 +07:00 [INF] Executing endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 11:08:32.302 +07:00 [INF] Route matched with {action = "GetWeather", controller = "ExternalData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWeather(Double, Double) on controller DisasterPredictionApi.Controllers.ExternalDataController (DisasterPredictionApi).
+2025-09-26 11:08:32.309 +07:00 [INF] Start processing HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=13.03887&lon=101.490104&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 11:08:32.315 +07:00 [INF] Sending HTTP request GET https://api.openweathermap.org/data/3.0/onecall?lat=13.03887&lon=101.490104&exclude=hourly,daily&appid=784fcddc7b1960ce113419eddd3936d6
+2025-09-26 11:08:32.379 +07:00 [INF] Received HTTP response headers after 60.0132ms - 200
+2025-09-26 11:08:32.382 +07:00 [INF] End processing HTTP request after 73.1075ms - 200
+2025-09-26 11:08:32.383 +07:00 [INF] 🌍 Weather data fetched from OpenWeather API.
+2025-09-26 11:08:32.385 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Text.Json.JsonDocument'.
+2025-09-26 11:08:32.396 +07:00 [INF] Executed action DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi) in 92.2442ms
+2025-09-26 11:08:32.398 +07:00 [INF] Executed endpoint 'DisasterPredictionApi.Controllers.ExternalDataController.GetWeather (DisasterPredictionApi)'
+2025-09-26 11:08:32.400 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/ExternalData/weather?lat=13.03887&lon=101.490104 - 200 null application/json; charset=utf-8 101.9872ms

@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\controllers\\alertsettingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:controllers\\alertsettingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\controllers\\alertscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:controllers\\alertscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\services\\iexternaldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:services\\iexternaldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\services\\ialertservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:services\\ialertservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\services\\externaldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:services\\externaldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\services\\alertservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:services\\alertservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\controllers\\regionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:controllers\\regionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\controllers\\externaldatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:controllers\\externaldatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\controllers\\disasterriskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:controllers\\disasterriskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\models\\region.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:models\\region.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\models\\disasterriskreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:models\\disasterriskreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\models\\alertsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:models\\alertsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|c:\\users\\acer\\desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (t.t. software solution)\\models\\alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-1234-1234-123456789012}|DisasterPredictionApi.csproj|solutionrelative:models\\alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IExternalDataService.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Services\\IExternalDataService.cs",
+              "RelativeDocumentMoniker": "Services\\IExternalDataService.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Services\\IExternalDataService.cs",
+              "RelativeToolTip": "Services\\IExternalDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:01:20.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAlertService.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Services\\IAlertService.cs",
+              "RelativeDocumentMoniker": "Services\\IAlertService.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Services\\IAlertService.cs",
+              "RelativeToolTip": "Services\\IAlertService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:01:07.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExternalDataService.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Services\\ExternalDataService.cs",
+              "RelativeDocumentMoniker": "Services\\ExternalDataService.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Services\\ExternalDataService.cs",
+              "RelativeToolTip": "Services\\ExternalDataService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:00:54.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AlertService.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Services\\AlertService.cs",
+              "RelativeDocumentMoniker": "Services\\AlertService.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Services\\AlertService.cs",
+              "RelativeToolTip": "Services\\AlertService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:00:42.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegionsController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Controllers\\RegionsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RegionsController.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Controllers\\RegionsController.cs",
+              "RelativeToolTip": "Controllers\\RegionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:00:06.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlertsController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Controllers\\AlertsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AlertsController.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Controllers\\AlertsController.cs",
+              "RelativeToolTip": "Controllers\\AlertsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:52:59.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlertSettingsController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Controllers\\AlertSettingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AlertSettingsController.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Controllers\\AlertSettingsController.cs",
+              "RelativeToolTip": "Controllers\\AlertSettingsController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwBkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:55:01.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DisasterRisksController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Controllers\\DisasterRisksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DisasterRisksController.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Controllers\\DisasterRisksController.cs",
+              "RelativeToolTip": "Controllers\\DisasterRisksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:59:41.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Region.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Models\\Region.cs",
+              "RelativeDocumentMoniker": "Models\\Region.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Models\\Region.cs",
+              "RelativeToolTip": "Models\\Region.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:59:10.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DisasterRiskReport.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Models\\DisasterRiskReport.cs",
+              "RelativeDocumentMoniker": "Models\\DisasterRiskReport.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Models\\DisasterRiskReport.cs",
+              "RelativeToolTip": "Models\\DisasterRiskReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:59:09.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AlertSetting.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Models\\AlertSetting.cs",
+              "RelativeDocumentMoniker": "Models\\AlertSetting.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Models\\AlertSetting.cs",
+              "RelativeToolTip": "Models\\AlertSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:59:05.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExternalDataController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Controllers\\ExternalDataController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExternalDataController.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Controllers\\ExternalDataController.cs",
+              "RelativeToolTip": "Controllers\\ExternalDataController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:57:14.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:53:06.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Alert.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Models\\Alert.cs",
+              "RelativeDocumentMoniker": "Models\\Alert.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\\u0E07\u0E32\u0E19\\\u0E2A\u0E21\u0E31\u0E04\u0E23\u0E07\u0E32\u0E19\\\u0E41\u0E1A\u0E1A\u0E17\u0E14\u0E2A\u0E2D\u0E1A\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E15\u0E33\u0E41\u0E2B\u0E19\u0E48\u0E07 .\uD835\uDDE1\uD835\uDDF2\uD835\uDE01 \uD835\uDDD7\uD835\uDDF2\uD835\uDE03\uD835\uDDF2\uD835\uDDF9\uD835\uDDFC\uD835\uDDFD\uD835\uDDF2\uD835\uDDFF (\uD835\uDDD6#) (T.T. Software Solution)\\Models\\Alert.cs",
+              "RelativeToolTip": "Models\\Alert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:58:27.712Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

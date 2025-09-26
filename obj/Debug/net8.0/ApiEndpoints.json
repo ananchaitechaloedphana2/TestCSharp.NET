@@ -1,0 +1,121 @@
+[
+  {
+    "ContainingType": "DisasterPredictionApi.Controllers.AlertsController",
+    "Method": "GetAlerts",
+    "RelativePath": "api/Alerts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DisasterPredictionApi.Controllers.AlertSettingsController",
+    "Method": "AddAlertSetting",
+    "RelativePath": "api/AlertSettings",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "setting",
+        "Type": "DisasterPredictionApi.Models.AlertSetting",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DisasterPredictionApi.Controllers.AlertSettingsController",
+    "Method": "GetAlertSettings",
+    "RelativePath": "api/AlertSettings",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DisasterPredictionApi.Controllers.AlertsController",
+    "Method": "SendAlert",
+    "RelativePath": "api/Alerts/send",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "alert",
+        "Type": "DisasterPredictionApi.Models.Alert",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DisasterPredictionApi.Controllers.DisasterRisksController",
+    "Method": "GetRisks",
+    "RelativePath": "api/DisasterRisks",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DisasterPredictionApi.Controllers.ExternalDataController",
+    "Method": "GetEarthquakes",
+    "RelativePath": "api/ExternalData/earthquakes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DisasterPredictionApi.Controllers.ExternalDataController",
+    "Method": "GetWeather",
+    "RelativePath": "api/ExternalData/weather",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lat",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "lon",
+        "Type": "System.Double",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DisasterPredictionApi.Controllers.RegionsController",
+    "Method": "AddRegion",
+    "RelativePath": "api/Regions",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "region",
+        "Type": "DisasterPredictionApi.Models.Region",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DisasterPredictionApi.Controllers.RegionsController",
+    "Method": "GetRegions",
+    "RelativePath": "api/Regions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
